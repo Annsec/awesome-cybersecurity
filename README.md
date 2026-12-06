@@ -43,6 +43,7 @@ Curated list of awesome cybersecurity companies and solutions.
 - [Sophos](https://www.sophos.com/)
 - [Bitdefender](https://www.bitdefender.com/)
 - [Cyphort](https://www.cyphort.com/)
+- [BrowserBox - Remote Browser Isolation](https://browserbox.io/go/int-annsec-awesome-cybersecurity?to=evaluate)
 
 ## Vulnerability management
 - [Defensecode](https://defensecode.com)

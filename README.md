@@ -53,6 +53,7 @@ Curated list of awesome cybersecurity companies and solutions.
 - [Wallarm](https://wallarm.com)
 - [Akamai](https://www.akamai.com/)
 - [Alertlogic](https://www.alertlogic.com/)
+- [EyalSec](https://eyalsec.com/)
 
 ## DDOS Protection
 - [Akamai](https://www.akamai.com/)
